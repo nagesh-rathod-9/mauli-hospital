@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>माऊली हायटेक हॉस्पिटल | मॅटर्निटी • सर्जिकल • मेडिसीन • सोनोग्राफी</title>
+<meta name="description" content="माऊली हायटेक हॉस्पिटल, गंगापूर — मॅटर्निटी, सर्जरी, मेडिसीन आणि सोनोग्राफी सेवा. २४x७ आपत्कालीन सेवा.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --maroon:#6E0F35;
+    --magenta:#C2185B;
+    --magenta-light:#E85D8A;
+    --magenta-pale:#FBE7ED;
+    --walnut:#7A5240;
+    --walnut-dark:#4E332A;
+    --cream:#FBF6F1;
+    --cream-dark:#F2E7DE;
+    --ink:#2B2320;
+    --grey-warm:#7A716B;
+    --gold:#C79A3D;
+    --shadow-soft: 0 10px 30px rgba(78,51,42,0.10);
+    --shadow-card: 0 6px 20px rgba(110,15,53,0.09);
+    --radius-lg: 26px;
+    --radius-md: 18px;
+    --radius-sm: 12px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Noto Sans Devanagari','Poppins',sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.7;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4{
+    font-family:'Noto Serif Devanagari','Poppins',serif;
+    font-weight:700;
+    color:var(--walnut-dark);
+    line-height:1.3;
+  }
+  .eng{font-family:'Poppins',sans-serif;}
+  img{max-width:100%; display:block;}
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+  .container{max-width:1180px; margin:0 auto; padding:0 24px;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:14px 28px; border-radius:100px; font-weight:600; font-size:15.5px;
+    border:none; cursor:pointer; transition:transform .25s ease, box-shadow .25s ease;
+    font-family:'Noto Sans Devanagari','Poppins',sans-serif;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{background:linear-gradient(135deg,var(--magenta),var(--magenta-light)); color:#fff; box-shadow:0 10px 24px rgba(194,24,91,0.35);}
+  .btn-outline{background:#fff; color:var(--magenta); border:2px solid var(--magenta-pale); box-shadow:var(--shadow-card);}
+  .btn-gold{background:linear-gradient(135deg,var(--gold),#E0BB63); color:#3A2A0C; box-shadow:0 10px 24px rgba(199,154,61,0.35);}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:'Poppins',sans-serif; font-weight:600; letter-spacing:.14em;
+    text-transform:uppercase; font-size:12.5px; color:var(--magenta);
+    margin-bottom:14px;
+  }
+  .eyebrow::before{content:""; width:26px; height:2px; background:var(--gold); display:inline-block;}
+  .section-head{max-width:640px; margin:0 auto 46px; text-align:center;}
+  .section-head h2{font-size:clamp(26px,3.4vw,38px);}
+  .section-head p{color:var(--grey-warm); margin-top:12px; font-size:16px;}
+  section{padding:88px 0;}
+  .fade-in{opacity:0; transform:translateY(26px); transition:opacity .8s ease, transform .8s ease;}
+  .fade-in.visible{opacity:1; transform:translateY(0);}
+
+  /* ---------- Emergency top strip ---------- */
+  .top-strip{
+    background:var(--maroon); color:#fff; font-family:'Poppins',sans-serif;
+    font-size:13.5px; padding:9px 0;
+  }
+  .top-strip .container{display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap;}
+  .top-strip .left{display:flex; align-items:center; gap:8px; font-weight:600;}
+  .top-strip .pulse{width:8px; height:8px; border-radius:50%; background:#5CE080; box-shadow:0 0 0 rgba(92,224,128,0.6); animation:pulse 1.8s infinite;}
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(92,224,128,.55);}
+    70%{box-shadow:0 0 0 8px rgba(92,224,128,0);}
+    100%{box-shadow:0 0 0 0 rgba(92,224,128,0);}
+  }
+  .top-strip .calls{display:flex; gap:18px; flex-wrap:wrap;}
+  .top-strip .calls a{display:flex; align-items:center; gap:6px; font-weight:600;}
+  .top-strip .calls a:hover{color:#FFD9E4;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:50; background:rgba(251,246,241,0.92);
+    backdrop-filter:blur(10px); border-bottom:1px solid rgba(122,82,64,0.08);
+    transition:box-shadow .3s ease;
+  }
+  header.scrolled{box-shadow:0 6px 24px rgba(78,51,42,0.08);}
+  .nav-wrap{display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:12px;}
+  .brand{display:flex; align-items:center; gap:12px; min-width:0;}
+  .brand img{flex-shrink:0; border-radius:50%; width:52px; height:52px;}
+  .brand-name{min-width:0;}
+  .brand-name h1{font-size:19px; margin:0; white-space:nowrap;}
+  .brand-name span{display:block; font-family:'Poppins',sans-serif; font-size:10.5px; letter-spacing:.16em; color:var(--magenta); font-weight:600; margin-top:2px; white-space:nowrap;}
+  nav ul{display:flex; gap:30px; align-items:center;}
+  nav a{font-weight:600; font-size:15px; color:var(--walnut-dark); position:relative; padding:4px 0;}
+  nav a::after{content:""; position:absolute; left:0; bottom:-2px; width:0; height:2px; background:var(--magenta); transition:width .25s ease;}
+  nav a:hover::after{width:100%;}
+  .header-cta{display:flex; align-items:center; gap:12px;}
+  .icon-btn{
+    width:44px; height:44px; border-radius:50%; background:var(--magenta-pale);
+    display:flex; align-items:center; justify-content:center; color:var(--magenta);
+  }
+  .menu-toggle{display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:6px; flex-shrink:0; position:relative; z-index:2;}
+  .menu-toggle span{width:26px; height:2.5px; background:var(--walnut-dark); border-radius:2px; transition:transform .3s ease, opacity .3s ease;}
+  .menu-toggle.active span:nth-child(1){transform:translateY(7.5px) rotate(45deg);}
+  .menu-toggle.active span:nth-child(2){opacity:0;}
+  .menu-toggle.active span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg);}
+
+  /* ---------- MODERN MOBILE DRAWER NAV ---------- */
+  .mobile-nav{
+    position:fixed; top:0; right:0; width:300px; max-width:85vw; height:100vh; height:100dvh;
+    background:rgba(255,255,255,0.96); backdrop-filter:blur(18px);
+    box-shadow:-20px 0 40px rgba(0,0,0,0.12);
+    z-index:60; padding:24px 20px;
+    transform:translateX(100%); transition:transform 0.4s cubic-bezier(0.4,0,0.2,1);
+    display:flex; flex-direction:column; gap:18px; overflow-y:auto;
+    border-left:1px solid rgba(122,82,64,0.08);
+  }
+  .mobile-nav.open{transform:translateX(0);}
+  .mobile-nav-close{
+    align-self:flex-end; background:none; border:none; font-size:24px; cursor:pointer; color:var(--walnut-dark);
+    padding:6px; line-height:1;
+  }
+  .mobile-nav .book-btn{
+    width:100%; justify-content:center; margin:0; padding:14px 20px;
+    font-size:15px;
+  }
+  .mobile-nav ul{margin-top:8px; display:flex; flex-direction:column; gap:4px;}
+  .mobile-nav ul a{
+    display:block; padding:14px 8px; font-size:16px; font-weight:600;
+    border-bottom:1px solid var(--cream-dark); color:var(--walnut-dark);
+    transition:color 0.2s;
+  }
+  .mobile-nav ul a:hover{color:var(--magenta);}
+  .mobile-nav .call-btn{
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    padding:14px; border-radius:100px; border:1.5px solid var(--cream-dark);
+    font-weight:700; font-size:15px; color:var(--walnut-dark); margin-top:auto;
+    text-align:center;
+  }
+  .nav-backdrop{
+    position:fixed; inset:0; background:rgba(43,35,32,0.4); z-index:59;
+    opacity:0; pointer-events:none; transition:opacity 0.35s ease;
+  }
+  .nav-backdrop.open{opacity:1; pointer-events:auto;}
+
+  /* ---------- Mobile sticky action bar ---------- */
+  .mobile-action-bar{
+    display:none; position:fixed; left:0; right:0; bottom:0; z-index:55;
+    background:#fff; border-top:1px solid var(--cream-dark);
+    box-shadow:0 -8px 24px rgba(78,51,42,0.12);
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    gap:12px;
+  }
+  .mobile-action-bar a, .mobile-action-bar button{
+    flex:1; display:flex; align-items:center; justify-content:center; gap:8px;
+    padding:13px 10px; border-radius:100px; font-weight:700; font-size:14px;
+    border:none; font-family:'Noto Sans Devanagari','Poppins',sans-serif; cursor:pointer;
+  }
+  .mobile-action-bar a{background:var(--cream); color:var(--walnut-dark); border:1.5px solid var(--cream-dark);}
+  .mobile-action-bar button{background:linear-gradient(135deg,var(--magenta),var(--magenta-light)); color:#fff; box-shadow:0 8px 18px rgba(194,24,91,0.3);}
+
+  /* ---------- Hero (larger image + new badge) ---------- */
+  .hero{
+    position:relative; padding:70px 0 100px; overflow:hidden;
+    background:radial-gradient(circle at 82% 18%, rgba(194,24,91,0.10), transparent 55%), var(--cream);
+  }
+  .hero .container{display:grid; grid-template-columns:1fr 1.1fr; gap:56px; align-items:center;}
+  .hero-rings{position:absolute; right:-120px; top:-80px; width:520px; height:520px; opacity:.5; pointer-events:none;}
+  .hero-title{font-size:clamp(32px,4.4vw,50px); margin-bottom:20px;}
+  .hero-title em{color:var(--magenta); font-style:normal; position:relative;}
+  .hero-sub{color:var(--grey-warm); font-size:17px; max-width:480px; margin-bottom:30px;}
+  .hero-actions{display:flex; gap:16px; flex-wrap:wrap; margin-bottom:38px;}
+  .hero-trust{display:flex; gap:30px; flex-wrap:wrap;}
+  .hero-trust .item{display:flex; flex-direction:column;}
+  .hero-trust .num{font-family:'Poppins',sans-serif; font-weight:800; font-size:26px; color:var(--walnut-dark);}
+  .hero-trust .lbl{font-size:13px; color:var(--grey-warm); margin-top:2px;}
+  .hero-media{position:relative;}
+  .hero-photo-frame{
+    position:relative; border-radius:32px; overflow:hidden; box-shadow:var(--shadow-soft);
+    border:8px solid #fff;
+  }
+  .hero-photo-frame img{width:100%; height:400px !important; object-fit:cover;}
+  .hero-badge{
+    position:absolute; left:16px; bottom:16px; background:#fff; border-radius:18px;
+    padding:14px 20px; box-shadow:var(--shadow-card); display:flex; align-items:center; gap:12px;
+    max-width:240px; z-index:2;
+  }
+  .hero-badge .badge-icon{
+    font-size:28px; line-height:1;
+  }
+  .hero-badge p{
+    font-size:13px; color:var(--walnut-dark); font-weight:700; line-height:1.3;
+  }
+
+  /* ---------- About ---------- */
+  .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center;}
+  .about-heading{font-size:clamp(24px,3vw,34px); margin-bottom:18px;}
+  .about-text{color:var(--grey-warm); margin-bottom:16px;}
+  .about-checks{display:flex; gap:16px; flex-wrap:wrap;}
+  .about-check{display:flex; align-items:center; gap:10px; background:var(--cream); padding:10px 16px; border-radius:100px;}
+  .about-check span:first-child{color:var(--gold); font-size:18px;}
+  .about-check span:last-child{font-weight:600; font-size:13.5px;}
+  .about-art svg{width:100%; display:block;}
+
+  /* ---------- Quick services ---------- */
+  .quick-services{background:#fff;}
+  .qs-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:20px;}
+  .qs-card{
+    background:var(--cream); border-radius:var(--radius-md); padding:28px 18px; text-align:center;
+    transition:transform .3s ease, box-shadow .3s ease, background .3s ease;
+  }
+  .qs-card:hover{transform:translateY(-8px); box-shadow:var(--shadow-card); background:#fff;}
+  .qs-icon{
+    width:60px; height:60px; margin:0 auto 16px; border-radius:50%;
+    background:linear-gradient(135deg,var(--magenta-pale),#fff);
+    display:flex; align-items:center; justify-content:center; color:var(--magenta);
+  }
+  .qs-card h4{font-size:15.5px; margin-bottom:6px;}
+  .qs-card p{font-size:12.5px; color:var(--grey-warm);}
+
+  /* ---------- Stats (Why choose us) ---------- */
+  .stats{background:linear-gradient(135deg,var(--maroon),var(--magenta)); color:#fff; position:relative; overflow:hidden;}
+  .stats::before{content:""; position:absolute; width:600px; height:600px; border:1px solid rgba(255,255,255,0.12); border-radius:50%; top:-260px; left:-160px;}
+  .stats::after{content:""; position:absolute; width:420px; height:420px; border:1px solid rgba(255,255,255,0.10); border-radius:50%; bottom:-220px; right:-100px;}
+  .stats .section-head h2, .stats .section-head p{color:#fff;}
+  .stats .section-head p{color:rgba(255,255,255,0.8);}
+  .stats-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:24px; position:relative; z-index:1;}
+  .stat-card{text-align:center;}
+  .stat-card .count{font-family:'Poppins',sans-serif; font-weight:800; font-size:44px;}
+  .stat-card .count span{color:var(--gold);}
+  .stat-card .lbl{margin-top:8px; font-size:14.5px; color:rgba(255,255,255,0.85);}
+
+  /* ---------- Departments ---------- */
+  .dept-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px;}
+  .dept-card{
+    background:#fff; border-radius:var(--radius-lg); padding:32px 28px; box-shadow:var(--shadow-card);
+    border:1px solid rgba(122,82,64,0.06); transition:transform .3s ease, border-color .3s ease;
+  }
+  .dept-card:hover{transform:translateY(-6px); border-color:var(--magenta-pale);}
+  .dept-num{font-family:'Poppins',sans-serif; font-weight:700; font-size:13px; color:var(--gold); letter-spacing:.1em; margin-bottom:14px; display:block;}
+  .dept-icon{width:52px; height:52px; border-radius:16px; background:var(--magenta-pale); display:flex; align-items:center; justify-content:center; color:var(--magenta); margin-bottom:18px;}
+  .dept-card h3{font-size:19.5px; margin-bottom:10px;}
+  .dept-card p{font-size:14.5px; color:var(--grey-warm); margin-bottom:16px;}
+  .dept-tags{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px;}
+  .dept-tags span{background:var(--cream); border-radius:100px; padding:5px 12px; font-size:12px; color:var(--walnut); font-weight:600;}
+  .dept-link{color:var(--magenta); font-weight:700; font-size:14px; display:inline-flex; align-items:center; gap:6px;}
+
+  /* ---------- Doctors ---------- */
+  .doctors{background:#fff;}
+  .doc-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px;}
+  .doc-card{
+    background:var(--cream); border-radius:var(--radius-lg); padding:28px; text-align:center;
+    box-shadow:var(--shadow-card); transition:transform .3s ease;
+  }
+  .doc-card:hover{transform:translateY(-6px);}
+  .doc-avatar{
+    width:96px; height:96px; border-radius:50%; margin:0 auto 16px; display:flex; align-items:center; justify-content:center;
+    border:5px solid #fff; box-shadow:var(--shadow-card);
+  }
+  .doc-card h4{font-size:18px; margin-bottom:4px;}
+  .doc-card .spec{color:var(--magenta); font-weight:700; font-size:14px; margin-bottom:6px;}
+  .doc-card .exp{font-size:13px; color:var(--walnut-dark); margin-bottom:8px;}
+  .doc-btn{display:inline-block; font-size:14px; font-weight:700; color:var(--walnut-dark); border:1.5px solid var(--cream-dark); padding:8px 22px; border-radius:100px; margin-top:10px; transition:background .3s, color .3s;}
+  .doc-btn:hover{background:var(--magenta); color:#fff; border-color:var(--magenta);}
+
+  /* ---------- Facilities ---------- */
+  .fac-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:22px;}
+  .fac-card{
+    background:var(--cream-dark); border-radius:var(--radius-md); padding:26px 20px;
+    display:flex; flex-direction:column; gap:14px;
+  }
+  .fac-icon{width:48px; height:48px; border-radius:14px; background:#fff; display:flex; align-items:center; justify-content:center; color:var(--magenta); box-shadow:var(--shadow-card);}
+  .fac-card h4{font-size:15.5px;}
+  .fac-card p{font-size:13px; color:var(--grey-warm);}
+
+  /* ---------- Testimonials ---------- */
+  .testi{background:var(--cream);}
+  .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  .testi-card{background:#fff; border-radius:var(--radius-lg); padding:30px; box-shadow:var(--shadow-card);}
+  .stars{color:var(--gold); font-size:16px; margin-bottom:14px; letter-spacing:2px;}
+  .testi-card p{font-size:14.5px; color:var(--walnut-dark); margin-bottom:20px;}
+  .testi-who{display:flex; align-items:center; gap:12px;}
+  .testi-avatar{width:42px; height:42px; border-radius:50%; background:var(--magenta-pale); display:flex; align-items:center; justify-content:center; color:var(--magenta); font-weight:700; font-family:'Poppins',sans-serif;}
+  .testi-who b{font-size:14px; display:block;}
+  .testi-who span{font-size:12px; color:var(--grey-warm);}
+
+  /* ---------- Appointment banner ---------- */
+  .appt-banner{
+    background:linear-gradient(120deg,var(--walnut-dark),var(--walnut)); border-radius:32px; color:#fff;
+    padding:56px 50px; display:flex; align-items:center; justify-content:space-between; gap:30px; flex-wrap:wrap;
+    position:relative; overflow:hidden;
+  }
+  .appt-banner::before{content:""; position:absolute; width:280px; height:280px; border-radius:50%; background:rgba(199,154,61,0.18); right:-80px; top:-100px;}
+  .appt-banner h3{color:#fff; font-size:clamp(22px,3vw,30px); max-width:480px; position:relative;}
+  .appt-banner p{color:rgba(255,255,255,0.75); margin-top:10px; max-width:460px; position:relative;}
+  .appt-banner .btn{position:relative;}
+
+  /* ---------- Gallery ---------- */
+  .gallery-grid{display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:150px; gap:16px;}
+  .gallery-grid .g1{grid-column:span 2; grid-row:span 2;}
+  .gallery-grid div{border-radius:18px; overflow:hidden; position:relative;}
+  .gallery-grid img{width:100%; height:100%; object-fit:cover;}
+  .g-ph{width:100%; height:100%; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:700; font-size:13px; text-align:center; padding:10px;}
+
+  /* ---------- Contact ---------- */
+  .contact{background:#fff;}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:start;}
+  .contact-info h3{font-size:22px; margin-bottom:18px;}
+  .info-row{display:flex; gap:16px; margin-bottom:20px;}
+  .info-icon{width:44px; height:44px; border-radius:14px; background:var(--magenta-pale); color:var(--magenta); display:flex; align-items:center; justify-content:center; flex-shrink:0;}
+  .info-row h5{font-size:14.5px; margin-bottom:3px;}
+  .info-row p{font-size:13.5px; color:var(--grey-warm);}
+  .hours-table{width:100%; border-collapse:collapse; margin-top:20px; font-size:13.5px;}
+  .hours-table td{padding:9px 4px; border-bottom:1px solid var(--cream-dark);}
+  .hours-table td:last-child{text-align:right; font-weight:700; color:var(--walnut-dark);}
+  .map-wrap{border-radius:var(--radius-lg); overflow:hidden; box-shadow:var(--shadow-card); height:230px; margin-top:24px;}
+  .map-wrap iframe{width:100%; height:100%; border:0;}
+  .contact-form{background:var(--cream); border-radius:var(--radius-lg); padding:34px; box-shadow:var(--shadow-card);}
+  .form-row{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px;}
+  .form-row.full{grid-template-columns:1fr;}
+  .contact-form input, .contact-form select, .contact-form textarea{
+    width:100%; padding:13px 16px; border-radius:12px; border:1.5px solid var(--cream-dark); background:#fff;
+    font-family:inherit; font-size:14px; color:var(--ink);
+  }
+  .contact-form textarea{min-height:100px; resize:vertical;}
+  .privacy-note{font-size:12px; color:var(--grey-warm); margin-top:10px; display:flex; gap:8px; align-items:flex-start;}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--walnut-dark); color:rgba(255,255,255,0.82); padding:64px 0 24px;}
+  .footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1.1fr; gap:40px; padding-bottom:40px; border-bottom:1px solid rgba(255,255,255,0.1);}
+  .footer-brand p{font-size:13.5px; margin-top:14px; color:rgba(255,255,255,0.62); max-width:280px;}
+  .footer-col h5{color:#fff; font-size:15px; margin-bottom:16px;}
+  .footer-col li{margin-bottom:10px; font-size:13.5px;}
+  .footer-col a:hover{color:var(--gold);}
+  .social-row{display:flex; gap:10px; margin-top:18px;}
+  .social-row a{width:38px; height:38px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center;}
+  .social-row a:hover{background:var(--magenta);}
+  .footer-bottom{padding-top:22px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:12.5px; color:rgba(255,255,255,0.5);}
+
+  /* ---------- Floating WhatsApp ---------- */
+  .whatsapp-float{
+    position:fixed; bottom:26px; right:26px; z-index:60; width:60px; height:60px; border-radius:50%;
+    background:#25D366; display:flex; align-items:center; justify-content:center; box-shadow:0 12px 28px rgba(37,211,102,0.45);
+    animation:float-bob 2.6s ease-in-out infinite;
+  }
+  @keyframes float-bob{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+
+  /* ---------- Appointment Modal ---------- */
+  .modal-overlay{
+    position:fixed; inset:0; background:rgba(43,35,32,0.55); backdrop-filter:blur(3px); z-index:100;
+    display:none; align-items:center; justify-content:center; padding:20px;
+  }
+  .modal-overlay.open{display:flex;}
+  .modal-box{
+    background:#fff; border-radius:28px; max-width:560px; width:100%; max-height:88vh; overflow-y:auto;
+    padding:36px; position:relative; box-shadow:0 30px 70px rgba(0,0,0,0.3);
+  }
+  .modal-close{position:absolute; top:20px; right:20px; width:36px; height:36px; border-radius:50%; background:var(--cream); border:none; cursor:pointer; font-size:18px; color:var(--walnut-dark);}
+  .modal-steps{display:flex; gap:8px; margin-bottom:26px;}
+  .modal-steps div{flex:1; height:5px; border-radius:10px; background:var(--cream-dark);}
+  .modal-steps div.active{background:var(--magenta);}
+  .step{display:none;}
+  .step.active{display:block;}
+  .step h3{font-size:20px; margin-bottom:6px;}
+  .step p.hint{font-size:13px; color:var(--grey-warm); margin-bottom:20px;}
+  .choice-grid{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:20px;}
+  .choice{
+    border:1.5px solid var(--cream-dark); border-radius:14px; padding:14px 16px; cursor:pointer; font-size:14px; font-weight:600;
+    transition:.2s; text-align:center;
+  }
+  .choice:hover{border-color:var(--magenta-light);}
+  .choice.selected{border-color:var(--magenta); background:var(--magenta-pale); color:var(--magenta);}
+  .slot-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:20px;}
+  .slot{border:1.5px solid var(--cream-dark); border-radius:10px; padding:10px 6px; text-align:center; font-size:12.5px; cursor:pointer; font-weight:600;}
+  .slot:hover{border-color:var(--magenta-light);}
+  .slot.selected{background:var(--magenta); color:#fff; border-color:var(--magenta);}
+  .slot.disabled{opacity:.35; text-decoration:line-through; cursor:not-allowed;}
+  .modal-nav{display:flex; justify-content:space-between; margin-top:10px; gap:12px;}
+  .confirm-box{background:var(--cream); border-radius:16px; padding:24px; text-align:center;}
+  .confirm-box .tick{width:64px; height:64px; border-radius:50%; background:linear-gradient(135deg,var(--magenta),var(--magenta-light)); color:#fff; display:flex; align-items:center; justify-content:center; margin:0 auto 16px; font-size:28px;}
+
+  /* ==================================================================
+     RESPONSIVE
+     ================================================================== */
+  @media (max-width:980px){
+    section{padding:72px 0;}
+    nav{display:none;}
+    .menu-toggle{display:flex;}
+    .hero{padding:44px 0 60px;}
+    .hero .container{grid-template-columns:1fr; gap:40px;}
+    .hero-media{order:-1;}
+    .hero-photo-frame img{height:400px;}
+    .hero-copy{text-align:center;}
+    .eyebrow{justify-content:center;}
+    .hero-sub{margin-left:auto; margin-right:auto;}
+    .hero-actions{justify-content:center;}
+    .hero-trust{justify-content:center;}
+    .about-grid{grid-template-columns:1fr; gap:36px;}
+    .about-art{order:-1; max-width:280px; margin:0 auto;}
+    .about-checks{justify-content:center;}
+    .qs-grid{grid-template-columns:repeat(3,1fr);}
+    .stats-grid{grid-template-columns:repeat(2,1fr); gap:34px 24px;}
+    .dept-grid{grid-template-columns:repeat(2,1fr);}
+    .fac-grid{grid-template-columns:repeat(2,1fr);}
+    .testi-grid{grid-template-columns:repeat(2,1fr);}
+    .contact-grid{grid-template-columns:1fr; gap:40px;}
+    .contact-form{max-width:560px;}
+    .appt-banner{padding:44px 38px;}
+    .footer-grid{grid-template-columns:1fr 1fr; row-gap:34px;}
+    .footer-brand{grid-column:span 2;}
+  }
+
+  @media (max-width:600px){
+    .container{padding:0 18px;}
+    section{padding:56px 0;}
+    .section-head{margin-bottom:36px;}
+    .section-head p{font-size:14.5px;}
+    .top-strip{padding:8px 0;}
+    .top-strip .container{flex-direction:column; gap:6px; text-align:center;}
+    .top-strip .left{font-size:12px; justify-content:center;}
+    .top-strip .calls{justify-content:center; gap:10px 16px; font-size:12px;}
+    .nav-wrap{padding:11px 0;}
+    .brand{gap:9px;}
+    .brand img{width:40px; height:40px;}
+    .brand-name h1{font-size:14.5px;}
+    .brand-name span{display:none;}
+    .header-cta{gap:6px;}
+    .header-cta .icon-btn, .header-cta .desktop-book{display:none;}
+    .hero{padding:32px 0 44px;}
+    .hero .container{grid-template-columns:1fr; gap:30px;}
+    .hero-media{order:-1;}
+    .hero-photo-frame img{height:280px;}
+    .hero-rings{width:340px; height:340px; right:-160px; top:-100px;}
+    .hero-title{margin-bottom:16px;}
+    .hero-sub{font-size:15px; margin-bottom:24px;}
+    .hero-actions{gap:12px; margin-bottom:30px;}
+    .hero-actions .btn{flex:1 1 auto; justify-content:center; padding:13px 18px; font-size:14.5px;}
+    .hero-trust{gap:16px 22px; justify-content:space-between;}
+    .hero-trust .item{flex:0 0 auto;}
+    .hero-trust .num{font-size:20px;}
+    .hero-trust .lbl{font-size:11.5px;}
+    .hero-photo-frame{border-width:6px; border-radius:24px;}
+    .hero-badge{
+      left:8px; bottom:8px; padding:10px 14px; border-radius:14px; max-width:220px;
+    }
+    .hero-badge .badge-icon{font-size:22px;}
+    .hero-badge p{font-size:12px;}
+    .qs-grid{grid-template-columns:repeat(2,1fr); gap:14px;}
+    .qs-card{padding:22px 14px;}
+    .qs-icon{width:50px; height:50px; font-size:20px; margin-bottom:12px;}
+    .qs-card h4{font-size:14px;}
+    .stats-grid{grid-template-columns:repeat(2,1fr); gap:28px 16px;}
+    .stat-card .count{font-size:32px;}
+    .stat-card .lbl{font-size:13px;}
+    .about-grid{gap:26px;}
+    .about-art{max-width:220px;}
+    .about-heading{text-align:center;}
+    .about-text{text-align:center;}
+    .dept-grid{grid-template-columns:1fr; gap:18px;}
+    .dept-card{padding:26px 22px;}
+    .doc-grid{grid-template-columns:1fr;}
+    .fac-grid{grid-template-columns:1fr 1fr; gap:14px;}
+    .fac-card{padding:20px 16px;}
+    .testi-grid{grid-template-columns:1fr; gap:18px;}
+    .testi-card{padding:24px;}
+    .appt-banner{padding:34px 24px; text-align:center; justify-content:center; border-radius:24px;}
+    .appt-banner h3{max-width:100%;}
+    .appt-banner p{max-width:100%;}
+    .gallery-grid{grid-template-columns:repeat(2,1fr); grid-auto-rows:110px; gap:10px;}
+    .gallery-grid .g1{grid-column:span 2; grid-row:span 1; grid-auto-rows:180px;}
+    .g-ph{font-size:11.5px;}
+    .contact-info h3{font-size:19px;}
+    .contact-form{padding:24px; border-radius:20px;}
+    .map-wrap{height:190px;}
+    .form-row{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr; gap:30px;}
+    .footer-brand{grid-column:auto;}
+    .footer-brand p{max-width:100%;}
+    .footer-bottom{flex-direction:column; text-align:center; gap:6px;}
+    .mobile-action-bar{display:flex;}
+    body{padding-bottom:78px;}
+    .whatsapp-float{bottom:94px; width:50px; height:50px;}
+    .whatsapp-float svg{width:22px; height:22px;}
+    .modal-overlay{align-items:flex-end; padding:0;}
+    .modal-box{
+      max-width:100%; width:100%; border-radius:24px 24px 0 0; max-height:92vh;
+      padding:26px 20px 22px;
+    }
+    .choice-grid{gap:10px;}
+    .choice{padding:12px 10px; font-size:13.5px;}
+    .slot-grid{gap:8px;}
+    .slot{font-size:12px; padding:10px 4px;}
+  }
+
+  @media (max-width:380px){
+    .container{padding:0 14px;}
+    .hero-title{font-size:26px;}
+    .hero-actions .btn{font-size:13.5px; padding:12px 14px;}
+    .hero-trust{justify-content:space-between; gap:12px;}
+    .qs-grid{grid-template-columns:repeat(2,1fr); gap:10px;}
+    .stats-grid{gap:22px 10px;}
+    .stat-card .count{font-size:27px;}
+    .fac-grid{grid-template-columns:1fr;}
+    .doc-card{flex:0 0 auto;}
+    .choice-grid{grid-template-columns:1fr;}
+    .slot-grid{grid-template-columns:repeat(2,1fr);}
+    .mobile-action-bar a span, .mobile-action-bar button span{display:none;}
+    .mobile-action-bar a, .mobile-action-bar button{font-size:20px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= TOP EMERGENCY STRIP ================= -->
+<div class="top-strip">
+  <div class="container">
+    <div class="left"><span class="pulse"></span> आपत्कालीन सेवा २४x७ उपलब्ध — रुग्णवाहिका सेवा</div>
+    <div class="calls">
+      <a href="tel:8275043275">📞 ८२७५०४३२७५</a>
+      <a href="tel:8329274794">📞 ८३२९२७४७९४</a>
+      <a href="https://wa.me/918275043275" target="_blank" rel="noopener">💬 WhatsApp वर संपर्क करा</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header id="siteHeader">
+  <div class="container nav-wrap">
+    <div class="brand">
+      <img src="logo1.png" alt="माऊली हायटेक हॉस्पिटल लोगो" width="52" height="52">
+      <div class="brand-name">
+        <h1>माऊली हायटेक हॉस्पिटल</h1>
+        <span class="eng">MULTI-SPECIALITY HOSPITAL, GANGAPUR</span>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">मुख्यपृष्ठ</a></li>
+        <li><a href="#about">आमच्याविषयी</a></li>
+        <li><a href="#departments">विभाग</a></li>
+        <li><a href="#doctors">डॉक्टर्स</a></li>
+        <li><a href="#facilities">सुविधा</a></li>
+        <li><a href="#contact">संपर्क</a></li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:8275043275" class="icon-btn" title="कॉल करा" aria-label="Call">📞</a>
+      <button class="btn btn-primary desktop-book" onclick="openModal()">अपॉइंटमेंट बुक करा</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= MODERN MOBILE DRAWER NAV ================= -->
+<div id="mobileNav" class="mobile-nav">
+  <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+  <button class="btn btn-primary book-btn" onclick="openModal()">📅 अपॉइंटमेंट बुक करा</button>
+  <ul>
+    <li><a href="#home">मुख्यपृष्ठ</a></li>
+    <li><a href="#about">आमच्याविषयी</a></li>
+    <li><a href="#departments">विभाग</a></li>
+    <li><a href="#doctors">डॉक्टर्स</a></li>
+    <li><a href="#facilities">सुविधा</a></li>
+    <li><a href="#contact">संपर्क</a></li>
+  </ul>
+  <a href="tel:8275043275" class="call-btn">📞 आत्ताच कॉल करा — ८२७५०४३२७५</a>
+</div>
+<div class="nav-backdrop" id="navBackdrop"></div>
+
+<!-- ================= MOBILE STICKY ACTION BAR ================= -->
+<div class="mobile-action-bar">
+  <a href="tel:8275043275">📞 <span>कॉल करा</span></a>
+  <button onclick="openModal()">📅 <span>अपॉइंटमेंट बुक करा</span></button>
+</div>
+
+<!-- ================= HERO (larger image + 24x7 badge) ================= -->
+<section class="hero" id="home">
+  <svg class="hero-rings" viewBox="0 0 500 500" fill="none">
+    <circle cx="250" cy="250" r="240" stroke="#C2185B" stroke-width="1"/>
+    <circle cx="250" cy="250" r="190" stroke="#C79A3D" stroke-width="1"/>
+    <circle cx="250" cy="250" r="140" stroke="#C2185B" stroke-width="1"/>
+  </svg>
+  <div class="container">
+    <div class="hero-copy fade-in">
+      <div class="eyebrow">मॅटर्निटी • सर्जिकल • मेडिसीन • सोनोग्राफी</div>
+      <h2 class="hero-title">प्रत्येक आईची आणि <em>कुटुंबाची काळजी</em>, अत्याधुनिक तंत्रज्ञानासह</h2>
+      <p class="hero-sub">गंगापूर परिसरातील एक विश्वासार्ह मल्टि-स्पेशालिटी हॉस्पिटल — अनुभवी डॉक्टर्स, आधुनिक उपकरणे आणि २४x७ फार्मसी सेवा एकाच छताखाली.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="openModal()">📅 अपॉइंटमेंट बुक करा</button>
+        <a href="tel:8275043275" class="btn btn-outline">📞 आत्ताच कॉल करा</a>
+      </div>
+      <div class="hero-trust">
+        <div class="item"><span class="num eng">15+</span><span class="lbl">वर्षांचा अनुभव</span></div>
+        <div class="item"><span class="num eng">20,000+</span><span class="lbl">समाधानी रुग्ण</span></div>
+        <div class="item"><span class="num eng">10+</span><span class="lbl">तज्ञ डॉक्टर्स</span></div>
+        <div class="item"><span class="num eng">24x7</span><span class="lbl">आपत्कालीन सेवा</span></div>
+      </div>
+    </div>
+    <div class="hero-media fade-in">
+      <div class="hero-photo-frame">
+        <img src="https://content.jdmagicbox.com/v2/comp/aurangabad-maharashtra/s7/9999px240.x240.180411092159.i2s7/catalogue/mauli-hitech-hospital-gangapur-aurangabad-aurangabad-maharashtra-hospitals-vcsxookanf.jpg?imwidth=463" alt="माऊली हायटेक हॉस्पिटल इमारत" style="width:100%; height:100%; object-fit:cover;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= QUICK SERVICES ================= -->
+<section class="quick-services">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="eyebrow" style="justify-content:center">आमच्या सेवा</div>
+      <h2>एकाच ठिकाणी संपूर्ण वैद्यकीय सेवा</h2>
+      <p>सर्व वैद्यकीय सेवा एकाच छताखाली — वेळ आणि त्रास वाचवा</p>
+    </div>
+    <div class="qs-grid fade-in">
+      <div class="qs-card">
+        <div class="qs-icon">🤰</div>
+        <h4>मॅटर्निटी विभाग</h4>
+        <p>प्रसूती व स्त्रीरोग सेवा</p>
+      </div>
+      <div class="qs-card">
+        <div class="qs-icon">🩺</div>
+        <h4>सर्जरी विभाग</h4>
+        <p>जनरल व लॅप्रोस्कोपिक शस्त्रक्रिया</p>
+      </div>
+      <div class="qs-card">
+        <div class="qs-icon">💊</div>
+        <h4>मेडिसीन विभाग</h4>
+        <p>सर्वसाधारण आजारांवर उपचार</p>
+      </div>
+      <div class="qs-card">
+        <div class="qs-icon">🔬</div>
+        <h4>सोनोग्राफी</h4>
+        <p>अचूक निदान व तपासणी</p>
+      </div>
+      <div class="qs-card">
+        <div class="qs-icon">🏥</div>
+        <h4>फार्मसी</h4>
+        <p>२४x७ औषध सेवा</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS / WHY CHOOSE US ================= -->
+<section class="stats">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="eyebrow" style="justify-content:center; color:#FFD9E4;">आम्हालाच का निवडावे?</div>
+      <h2>विश्वास, अनुभव आणि आधुनिक उपचार</h2>
+      <p>हजारो कुटुंबांनी आमच्यावर ठेवलेला विश्वास हीच आमची खरी ओळख आहे</p>
+    </div>
+    <div class="stats-grid fade-in">
+      <div class="stat-card"><div class="count eng"><span class="counter" data-target="15">0</span><span>+</span></div><div class="lbl">वर्षांचा अनुभव</div></div>
+      <div class="stat-card"><div class="count eng"><span class="counter" data-target="20000">0</span><span>+</span></div><div class="lbl">उपचारित रुग्ण</div></div>
+      <div class="stat-card"><div class="count eng"><span class="counter" data-target="10">0</span><span>+</span></div><div class="lbl">तज्ञ डॉक्टर्स</div></div>
+      <div class="stat-card"><div class="count eng"><span class="counter" data-target="98">0</span><span>%</span></div><div class="lbl">यशाचा दर</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT (brief) ================= -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="fade-in">
+      <div class="eyebrow">आमच्याविषयी</div>
+      <h2 class="about-heading">माणुसकी आणि वैद्यकशास्त्र यांचा सुंदर संगम</h2>
+      <p class="about-text">माऊली हायटेक हॉस्पिटलची सुरुवात एका साध्या ध्येयाने झाली — प्रत्येक रुग्णाला घराइतकीच आपुलकीची आणि तेवढीच आधुनिक वैद्यकीय सेवा मिळावी. आज आमचे हॉस्पिटल मॅटर्निटी, सर्जरी, मेडिसीन आणि सोनोग्राफी या क्षेत्रांत गंगापूर परिसरातील एक विश्वासार्ह नाव बनले आहे.</p>
+      <p class="about-text" style="margin-bottom:26px;">अनुभवी डॉक्टर्सची टीम, अत्याधुनिक उपकरणे आणि २४x७ फार्मसी सेवा — या सर्वांमुळे रुग्ण आणि त्यांच्या कुटुंबीयांना एकाच ठिकाणी संपूर्ण काळजी मिळते.</p>
+      <div class="about-checks">
+        <div class="about-check"><span>✓</span><span>प्रमाणित व अनुभवी डॉक्टर्स</span></div>
+        <div class="about-check"><span>✓</span><span>आधुनिक ICU व OT सुविधा</span></div>
+      </div>
+    </div>
+    <div class="fade-in about-art">
+      <svg viewBox="0 0 400 400">
+        <circle cx="200" cy="200" r="190" fill="#FBE7ED"/>
+        <circle cx="200" cy="200" r="150" fill="none" stroke="#C79A3D" stroke-width="1.5" stroke-dasharray="4 8"/>
+        <circle cx="200" cy="150" r="55" fill="#C2185B" opacity="0.9"/>
+        <circle cx="200" cy="150" r="55" fill="none" stroke="#fff" stroke-width="4"/>
+        <text x="200" y="158" text-anchor="middle" font-size="34" fill="#fff">👩‍⚕️</text>
+        <path d="M120 320c0-50 36-90 80-90s80 40 80 90" fill="#7A5240" opacity="0.15"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DEPARTMENTS ================= -->
+<section id="departments" style="background:var(--cream-dark);">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="eyebrow" style="justify-content:center">आमचे विभाग</div>
+      <h2>तज्ञ विभाग, सर्वांगीण उपचार</h2>
+      <p>प्रत्येक विभागात अनुभवी तज्ञ डॉक्टर्स व आधुनिक उपकरणांद्वारे उपचार केले जातात</p>
+    </div>
+    <div class="dept-grid fade-in">
+      <div class="dept-card">
+        <span class="dept-num eng">DEPT / 01</span>
+        <div class="dept-icon">🤰</div>
+        <h3>स्त्रीरोग व प्रसूती विभाग</h3>
+        <p>नैसर्गिक व सुरक्षित प्रसूती, वेदनारहित प्रसूती सुविधा, सिझेरियन शस्त्रक्रिया व प्रसूतीपूर्व-पश्चात काळजी.</p>
+        <div class="dept-tags"><span>लॅप्रोस्कोपी</span><span>IUI</span><span>बंधत्व उपचार</span></div>
+        <a href="#" class="dept-link">अधिक वाचा →</a>
+      </div>
+      <div class="dept-card">
+        <span class="dept-num eng">DEPT / 02</span>
+        <div class="dept-icon">🧒</div>
+        <h3>बालरोग विभाग</h3>
+        <p>नवजात व लहान मुलांचे सर्व प्रकारचे निदान, उपचार आणि लसीकरण सेवा तज्ञ बालरोगतज्ञांमार्फत.</p>
+        <div class="dept-tags"><span>लसीकरण</span><span>NICU सहाय्य</span></div>
+        <a href="#" class="dept-link">अधिक वाचा →</a>
+      </div>
+      <div class="dept-card">
+        <span class="dept-num eng">DEPT / 03</span>
+        <div class="dept-icon">🔪</div>
+        <h3>सर्जरी विभाग</h3>
+        <p>हार्निया, अपेंडिक्स, मुतखडा, प्रोस्टेट व इतर सर्व प्रकारच्या जनरल व लॅप्रोस्कोपिक शस्त्रक्रिया.</p>
+        <div class="dept-tags"><span>लॅप्रोस्कोपिक</span><span>मुख्यज्वा शस्त्रक्रिया</span></div>
+        <a href="#" class="dept-link">अधिक वाचा →</a>
+      </div>
+      <div class="dept-card">
+        <span class="dept-num eng">DEPT / 04</span>
+        <div class="dept-icon">💊</div>
+        <h3>मेडिसीन विभाग</h3>
+        <p>ताप, मधुमेह, उच्च रक्तदाब, दमा यासह सर्व सर्वसाधारण आजारांवर सुसज्ज ICU सह उपचार.</p>
+        <div class="dept-tags"><span>ICU</span><span>ECG - 2D ECHO</span></div>
+        <a href="#" class="dept-link">अधिक वाचा →</a>
+      </div>
+      <div class="dept-card">
+        <span class="dept-num eng">DEPT / 05</span>
+        <div class="dept-icon">🔬</div>
+        <h3>सोनोग्राफी विभाग</h3>
+        <p>गरोदरपणातील तपासणीसह सर्व प्रकारच्या सोनोग्राफी अत्याधुनिक उपकरणांद्वारे अचूक निदान.</p>
+        <div class="dept-tags"><span>प्रसूतीपूर्व तपासणी</span><span>जनरल सोनोग्राफी</span></div>
+        <a href="#" class="dept-link">अधिक वाचा →</a>
+      </div>
+      <div class="dept-card">
+        <span class="dept-num eng">DEPT / 06</span>
+        <div class="dept-icon">🏪</div>
+        <h3>फार्मसी</h3>
+        <p>हॉस्पिटल परिसरातच २४x७ उपलब्ध औषध भांडार — रुग्णांसाठी घरपोच औषध सुविधा देखील उपलब्ध.</p>
+        <div class="dept-tags"><span>24x7</span><span>होम डिलिव्हरी</span></div>
+        <a href="#" class="dept-link">अधिक वाचा →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DOCTORS (Real) ================= -->
+<section class="doctors" id="doctors" style="background:#fff;">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="eyebrow" style="justify-content:center">आमचे डॉक्टर्स</div>
+      <h2>अनुभवी व तज्ञ डॉक्टर्सची टीम</h2>
+      <p>प्रत्येक रुग्णाला सर्वोत्तम उपचार देण्यासाठी आमचे तज्ञ डॉक्टर्स सदैव उपलब्ध</p>
+    </div>
+    <div class="doc-grid fade-in">
+      <div class="doc-card">
+        <div class="doc-avatar" style="background:linear-gradient(135deg,#C2185B,#8E1450); color:#fff; font-size:40px; display:flex; align-items:center; justify-content:center;">👨‍⚕️</div>
+        <h4>डॉ. रविंद्र ठवाळ</h4>
+        <div class="spec">स्त्रीरोग व लॅप्रोस्कोपी तज्ज्ञ</div>
+        <div class="exp eng">M.B.B.S., D.G.O., F.M.A.S.</div>
+        <p style="font-size:14px; color:var(--grey-warm); margin-top:8px;">12+ वर्षांचा अनुभव · Gynecology &amp; Laparoscopy Specialist</p>
+        <a href="#" class="doc-btn" onclick="openModal();return false;">अपॉइंटमेंट</a>
+      </div>
+      <div class="doc-card">
+        <div class="doc-avatar" style="background:linear-gradient(135deg,#C2185B,#8E1450); color:#fff; font-size:40px; display:flex; align-items:center; justify-content:center;">👩‍⚕️</div>
+        <h4>डॉ. सोनल ठवाळ</h4>
+        <div class="spec">स्त्रीरोग व प्रसूती तज्ज्ञ</div>
+        <div class="exp eng">B.H.M.S., C.C.H.M.P.</div>
+        <p style="font-size:14px; color:var(--grey-warm); margin-top:8px;">10+ वर्षांचा अनुभव · Gynecology &amp; Obstetrics Specialist</p>
+        <a href="#" class="doc-btn" onclick="openModal();return false;">अपॉइंटमेंट</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FACILITIES ================= -->
+<section id="facilities" style="background:var(--cream);">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="eyebrow" style="justify-content:center">पायाभूत सुविधा</div>
+      <h2>आधुनिक उपकरणे, आपुलकीची सेवा</h2>
+      <p>रुग्णांच्या सुरक्षिततेसाठी व सोयीसाठी सुसज्ज पायाभूत सुविधा</p>
+    </div>
+    <div class="fac-grid fade-in">
+      <div class="fac-card"><div class="fac-icon">🏨</div><h4>प्रसूती कक्ष</h4><p>अत्याधुनिक व निर्जंतुक लेबर रूम</p></div>
+      <div class="fac-card"><div class="fac-icon">⚕️</div><h4>ऑपरेशन थियेटर</h4><p>पूर्ण सुसज्ज मॉड्युलर OT</p></div>
+      <div class="fac-card"><div class="fac-icon">🛏️</div><h4>ICU सुविधा</h4><p>अतिदक्षता विभाग, २४x७ देखरेख</p></div>
+      <div class="fac-card"><div class="fac-icon">🚑</div><h4>रुग्णवाहिका</h4><p>२४x७ आपत्कालीन वाहतूक सेवा</p></div>
+      <div class="fac-card"><div class="fac-icon">🔬</div><h4>सोनोग्राफी लॅब</h4><p>अचूक निदानासाठी आधुनिक उपकरणे</p></div>
+      <div class="fac-card"><div class="fac-icon">💊</div><h4>फार्मसी</h4><p>औषध सेवा — २४x७</p></div>
+      <div class="fac-card"><div class="fac-icon">🛋️</div><h4>वेटिंग लाउंज</h4><p>प्रशस्त व आरामदायक बैठक व्यवस्था</p></div>
+      <div class="fac-card"><div class="fac-icon">🚗</div><h4>पार्किंग</h4><p>मोफत व सुरक्षित वाहन पार्किंग</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="testi">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="eyebrow" style="justify-content:center">रुग्णांचे अनुभव</div>
+      <h2>रुग्णांच्या शब्दांत आमची सेवा</h2>
+      <p>आमच्या सेवेवर विश्वास ठेवणाऱ्या कुटुंबीयांच्या प्रतिक्रिया</p>
+    </div>
+    <div class="testi-grid fade-in">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"माझी डिलिव्हरी अतिशय सुरळीत पार पडली. डॉक्टर व नर्सिंग स्टाफने खूप काळजी घेतली. हॉस्पिटल स्वच्छ आणि व्यवस्थित आहे."</p>
+        <div class="testi-who"><div class="testi-avatar eng">S</div><div><b>सौ. संगीता (पेशंट)</b><span>मॅटर्निटी विभाग</span></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"माझ्या वडिलांची शस्त्रक्रिया इथे झाली, डॉक्टरांनी सर्व प्रक्रिया व्यवस्थित समजावून सांगितली. खूप आपुलकीने वागणूक मिळाली."</p>
+        <div class="testi-who"><div class="testi-avatar eng">R</div><div><b>राजेश पवार (नातेवाईक)</b><span>सर्जरी विभाग</span></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"सोनोग्राफी अहवाल वेळेत मिळाला आणि डॉक्टरांनी सर्व शंकांचे शांतपणे निरसन केले. फार्मसीही जवळच असल्याने खूप सोयीचे झाले."</p>
+        <div class="testi-who"><div class="testi-avatar eng">M</div><div><b>मंगेश काळे (पेशंट)</b><span>सोनोग्राफी विभाग</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APPOINTMENT BANNER ================= -->
+<section>
+  <div class="container">
+    <div class="appt-banner fade-in">
+      <div>
+        <h3>आजच अपॉइंटमेंट बुक करा — तुमच्या आरोग्याची काळजी आमची जबाबदारी</h3>
+        <p>ऑनलाइन अपॉइंटमेंट बुक करून रांगेत वाट पाहण्याची गरज नाही. तुमच्या सोयीच्या वेळेनुसार डॉक्टरांची भेट निश्चित करा.</p>
+      </div>
+      <button class="btn btn-gold" onclick="openModal()">📅 अपॉइंटमेंट बुक करा</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section style="background:var(--cream-dark);">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="eyebrow" style="justify-content:center">छायाचित्र दालन</div>
+      <h2>आमचे हॉस्पिटल — एक नजर</h2>
+    </div>
+    <div class="gallery-grid fade-in">
+      <div class="g1"><img src="https://content.jdmagicbox.com/v2/comp/aurangabad-maharashtra/s7/9999px240.x240.180411092159.i2s7/catalogue/mauli-hitech-hospital-gangapur-aurangabad-aurangabad-maharashtra-hospitals-vcsxookanf.jpg?imwidth=463" alt="हॉस्पिटल इमारत"></div>
+      <div style="background:linear-gradient(135deg,#C2185B,#8E1450);"><div class="g-ph">प्रसूती कक्ष</div></div>
+      <div style="background:linear-gradient(135deg,#7A5240,#4E332A);"><div class="g-ph">ऑपरेशन थियेटर</div></div>
+      <div style="background:linear-gradient(135deg,#C79A3D,#A67A22);"><div class="g-ph">वेटिंग लाउंज</div></div>
+      <div style="background:linear-gradient(135deg,#8E1450,#6E0F35);"><div class="g-ph">रिसेप्शन</div></div>
+      <div style="background:linear-gradient(135deg,#4E332A,#2B2320);"><div class="g-ph">फार्मसी</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="eyebrow" style="justify-content:center">संपर्क साधा</div>
+      <h2>आम्हाला भेट द्या किंवा संपर्क करा</h2>
+      <p>तुमच्या प्रश्नांसाठी किंवा अपॉइंटमेंटसाठी खालील माहितीचा वापर करा</p>
+    </div>
+    <div class="contact-grid fade-in">
+      <div class="contact-info">
+        <h3>संपर्क माहिती</h3>
+        <div class="info-row">
+          <div class="info-icon">📍</div>
+          <div><h5>पत्ता</h5><p>लासूर रोड, गंगापूर, ता. गंगापूर, जि. औरंगाबाद (छत्रपती संभाजीनगर)</p></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">📞</div>
+          <div><h5>फोन (OPD / आपत्कालीन)</h5><p class="eng">8275043275 · 8329274794</p></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">💬</div>
+          <div><h5>WhatsApp</h5><p>अपॉइंटमेंट व चौकशीसाठी थेट संदेश पाठवा</p></div>
+        </div>
+        <table class="hours-table">
+          <tr><td>OPD वेळ</td><td>सकाळी ९ ते रात्री ९</td></tr>
+          <tr><td>फार्मसी</td><td class="eng">24 x 7</td></tr>
+          <tr><td>आपत्कालीन सेवा</td><td class="eng">24 x 7</td></tr>
+        </table>
+        <div class="map-wrap">
+          <iframe src="https://www.google.com/maps?q=Gangapur,Chhatrapati+Sambhajinagar,Maharashtra&output=embed" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3 style="font-size:19px; margin-bottom:18px;">संदेश पाठवा</h3>
+        <form onsubmit="event.preventDefault(); alert('धन्यवाद! तुमचा संदेश यशस्वीरित्या पाठवला गेला (डेमो).');">
+          <div class="form-row">
+            <input type="text" placeholder="पूर्ण नाव" required>
+            <input type="tel" placeholder="मोबाईल नंबर" required>
+          </div>
+          <div class="form-row full">
+            <select required>
+              <option value="">विभाग निवडा</option>
+              <option>मॅटर्निटी विभाग</option>
+              <option>सर्जरी विभाग</option>
+              <option>मेडिसीन विभाग</option>
+              <option>सोनोग्राफी विभाग</option>
+            </select>
+          </div>
+          <div class="form-row full">
+            <textarea placeholder="तुमचा संदेश / प्रश्न लिहा..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">संदेश पाठवा</button>
+          <p class="privacy-note">🔒 तुमची माहिती पूर्णपणे सुरक्षित ठेवली जाते व केवळ हॉस्पिटलच्या वैद्यकीय सेवेसाठी वापरली जाईल.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <img src="logo1.png" alt="लोगो" width="40" height="40" style="border-radius:50%;">
+          <div style="color:#fff; font-family:'Noto Serif Devanagari',serif; font-weight:700; font-size:17px;">माऊली हायटेक हॉस्पिटल</div>
+        </div>
+        <p>मॅटर्निटी, सर्जरी, मेडिसीन व सोनोग्राफी सेवा — २४x७ फार्मसीसह, गंगापूर परिसरातील विश्वासार्ह हॉस्पिटल.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="https://wa.me/918275043275" aria-label="WhatsApp">✆</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>त्वरित दुवे</h5>
+        <ul>
+          <li><a href="#about">आमच्याविषयी</a></li>
+          <li><a href="#departments">विभाग</a></li>
+          <li><a href="#doctors">डॉक्टर्स</a></li>
+          <li><a href="#facilities">सुविधा</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>विभाग</h5>
+        <ul>
+          <li><a href="#departments">मॅटर्निटी</a></li>
+          <li><a href="#departments">सर्जरी</a></li>
+          <li><a href="#departments">मेडिसीन</a></li>
+          <li><a href="#departments">सोनोग्राफी</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>संपर्क</h5>
+        <ul>
+          <li class="eng">📞 8275043275</li>
+          <li class="eng">📞 8329274794</li>
+          <li>लासूर रोड, गंगापूर, जि. औरंगाबाद</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 माऊली हायटेक हॉस्पिटल. सर्व हक्क राखीव.</span>
+      <span class="eng">Design Demo — Built for preview purposes</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+<a href="https://wa.me/918275043275" target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.36 5.07L2 22l5.06-1.33A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18c-1.62 0-3.13-.44-4.44-1.2l-.32-.19-3.01.79.8-2.93-.2-.3A7.96 7.96 0 014 12c0-4.41 3.59-8 8-8s8 3.59 8 8-3.59 8-8 8zm4.4-5.6c-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.18-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.46-.39-.4-.54-.4-.14 0-.3-.02-.46-.02s-.42.06-.64.3c-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28z"/></svg>
+</a>
+
+<!-- ================= APPOINTMENT MODAL ================= -->
+<div class="modal-overlay" id="apptModal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-steps">
+      <div class="s1 active"></div><div class="s2"></div><div class="s3"></div><div class="s4"></div>
+    </div>
+    <div class="step active" id="step1">
+      <h3>विभाग निवडा</h3>
+      <p class="hint">तुम्हाला कोणत्या विभागाशी संबंधित सेवा हवी आहे?</p>
+      <div class="choice-grid">
+        <div class="choice" onclick="selectChoice(this,'dept')">🤰 मॅटर्निटी</div>
+        <div class="choice" onclick="selectChoice(this,'dept')">🔪 सर्जरी</div>
+        <div class="choice" onclick="selectChoice(this,'dept')">💊 मेडिसीन</div>
+        <div class="choice" onclick="selectChoice(this,'dept')">🔬 सोनोग्राफी</div>
+      </div>
+      <div class="modal-nav"><span></span><button class="btn btn-primary" onclick="goStep(2)">पुढे जा →</button></div>
+    </div>
+    <div class="step" id="step2">
+      <h3>डॉक्टर निवडा</h3>
+      <p class="hint">उपलब्ध डॉक्टर्सपैकी एक निवडा</p>
+      <div class="choice-grid">
+        <div class="choice" onclick="selectChoice(this,'doc')">डॉ. रविंद्र ठवाळ</div>
+        <div class="choice" onclick="selectChoice(this,'doc')">डॉ. सोनल ठवाळ</div>
+        <div class="choice" onclick="selectChoice(this,'doc')">कोणीही उपलब्ध</div>
+      </div>
+      <div class="modal-nav"><button class="btn btn-outline" onclick="goStep(1)">← मागे</button><button class="btn btn-primary" onclick="goStep(3)">पुढे जा →</button></div>
+    </div>
+    <div class="step" id="step3">
+      <h3>तारीख व वेळ निवडा</h3>
+      <p class="hint">उपलब्ध वेळेनुसार स्लॉट निवडा</p>
+      <input type="date" style="width:100%; padding:12px 16px; border-radius:12px; border:1.5px solid var(--cream-dark); margin-bottom:16px;">
+      <div class="slot-grid">
+        <div class="slot" onclick="selectSlot(this)">10:00 AM</div>
+        <div class="slot" onclick="selectSlot(this)">11:30 AM</div>
+        <div class="slot disabled">01:00 PM</div>
+        <div class="slot" onclick="selectSlot(this)">04:00 PM</div>
+        <div class="slot" onclick="selectSlot(this)">05:30 PM</div>
+        <div class="slot disabled">07:00 PM</div>
+      </div>
+      <div class="modal-nav"><button class="btn btn-outline" onclick="goStep(2)">← मागे</button><button class="btn btn-primary" onclick="goStep(4)">पुढे जा →</button></div>
+    </div>
+    <div class="step" id="step4">
+      <h3>रुग्णाची माहिती</h3>
+      <p class="hint">अपॉइंटमेंट निश्चित करण्यासाठी खालील माहिती भरा</p>
+      <div class="form-row">
+        <input type="text" placeholder="पूर्ण नाव" required>
+        <input type="number" placeholder="वय" required>
+      </div>
+      <div class="form-row">
+        <input type="tel" placeholder="मोबाईल नंबर" required>
+        <select><option>पुरुष</option><option>स्त्री</option><option>इतर</option></select>
+      </div>
+      <div class="form-row full"><textarea placeholder="भेटीचे कारण (थोडक्यात)"></textarea></div>
+      <div class="modal-nav"><button class="btn btn-outline" onclick="goStep(3)">← मागे</button><button class="btn btn-primary" onclick="submitAppt()">अपॉइंटमेंट निश्चित करा ✓</button></div>
+    </div>
+    <div class="step" id="step5">
+      <div class="confirm-box">
+        <div class="tick">✓</div>
+        <h3 style="margin-bottom:10px;">अपॉइंटमेंट निश्चित झाली!</h3>
+        <p style="color:var(--grey-warm); font-size:14px; margin-bottom:18px;">तुमच्या मोबाईल नंबरवर SMS / WhatsApp द्वारे लवकरच पुष्टीकरण पाठवले जाईल. (हे डेमो बुकिंग आहे — प्रत्यक्ष अपॉइंटमेंटसाठी हॉस्पिटलशी संपर्क साधा.)</p>
+        <button class="btn btn-primary" onclick="closeModal()">ठीक आहे</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileNav = document.getElementById('mobileNav');
+  const navBackdrop = document.getElementById('navBackdrop');
+  const mobileNavClose = document.getElementById('mobileNavClose');
+
+  function openNav() {
+    mobileNav.classList.add('open');
+    navBackdrop.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeNav() {
+    mobileNav.classList.remove('open');
+    navBackdrop.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  menuToggle.addEventListener('click', openNav);
+  mobileNavClose.addEventListener('click', closeNav);
+  navBackdrop.addEventListener('click', closeNav);
+  document.querySelectorAll('#mobileNav a').forEach(a => a.addEventListener('click', closeNav));
+
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+  const counters = document.querySelectorAll('.counter');
+  const counterObs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const target = +el.dataset.target;
+        let cur = 0;
+        const step = Math.max(1, Math.ceil(target / 60));
+        const tick = () => {
+          cur += step;
+          if (cur >= target) { el.textContent = target.toLocaleString('en-IN'); }
+          else { el.textContent = cur.toLocaleString('en-IN'); requestAnimationFrame(tick); }
+        };
+        tick();
+        counterObs.unobserve(el);
+      }
+    });
+  }, { threshold: 0.4 });
+  counters.forEach(c => counterObs.observe(c));
+
+  function openModal(){
+    closeNav();
+    document.getElementById('apptModal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+    goStep(1);
+  }
+  function closeModal(){
+    document.getElementById('apptModal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function goStep(n){
+    document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+    document.getElementById('step'+n).classList.add('active');
+    document.querySelectorAll('.modal-steps > div').forEach((d,i) => d.classList.toggle('active', i < n));
+  }
+  function selectChoice(el, group){
+    el.parentElement.querySelectorAll('.choice').forEach(c => c.classList.remove('selected'));
+    el.classList.add('selected');
+  }
+  function selectSlot(el){
+    if (el.classList.contains('disabled')) return;
+    el.parentElement.querySelectorAll('.slot').forEach(s => s.classList.remove('selected'));
+    el.classList.add('selected');
+  }
+  function submitAppt(){ goStep(5); }
+  document.getElementById('apptModal').addEventListener('click', (e) => { if (e.target.id === 'apptModal') closeModal(); });
+</script>
+</body>
+</html>
